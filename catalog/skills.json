@@ -1,0 +1,452 @@
+[
+  {
+    "name": "studio-breadboarding",
+    "group": "Planning",
+    "path": "skills/studio-breadboarding/SKILL.md",
+    "description": "Transform a workflow description into affordance tables showing UI and Code affordances with their wiring. Use to map existing systems or design new ones from shaped parts."
+  },
+  {
+    "name": "studio-shaping",
+    "group": "Planning",
+    "path": "skills/studio-shaping/SKILL.md",
+    "description": "Use this methodology when collaboratively shaping a solution with the user - iterating on problem definition (requirements) and solution options (shapes)."
+  },
+  {
+    "name": "studio-framing-doc",
+    "group": "Planning",
+    "path": "skills/studio-framing-doc/SKILL.md",
+    "description": "Create a framing document from conversation transcripts. Use when the user has transcripts (VTT, call notes, etc.) and wants to produce a frame that captures the problem worth solving and why it was chosen over alternatives."
+  },
+  {
+    "name": "studio-kickoff-doc",
+    "group": "Planning",
+    "path": "skills/studio-kickoff-doc/SKILL.md",
+    "description": "Turn a shaped project kickoff transcript into a reference document for the builder. Use when the user has a transcript (VTT, etc.) from a kickoff call and wants to produce a document that captures what was shaped and agreed."
+  },
+  {
+    "name": "studio-diagnose",
+    "group": "Engineering",
+    "path": "skills/studio-diagnose/SKILL.md",
+    "description": "Disciplined diagnosis loop for hard bugs and performance regressions. Reproduce \u2192 minimise \u2192 hypothesise \u2192 instrument \u2192 fix \u2192 regression-test. Use when user says \"diagnose this\" / \"debug this\", reports a bug, says something is broken/throwing/failing, or describes a performance regression."
+  },
+  {
+    "name": "studio-tdd",
+    "group": "Engineering",
+    "path": "skills/studio-tdd/SKILL.md",
+    "description": "Test-driven development with red-green-refactor loop. Use when user wants to build features or fix bugs using TDD, mentions \"red-green-refactor\", wants integration tests, or asks for test-first development."
+  },
+  {
+    "name": "studio-grill-me",
+    "group": "Planning",
+    "path": "skills/studio-grill-me/SKILL.md",
+    "description": "Challenge assumptions in a proposed project."
+  },
+  {
+    "name": "studio-grill-with-docs",
+    "group": "Planning",
+    "path": "skills/studio-grill-with-docs/SKILL.md",
+    "description": "Resolve ambiguous decisions against a project's glossary and architecture records."
+  },
+  {
+    "name": "studio-to-prd",
+    "group": "Planning",
+    "path": "skills/studio-to-prd/SKILL.md",
+    "description": "Write a product requirements document from a shaped concept."
+  },
+  {
+    "name": "studio-to-issues",
+    "group": "Planning",
+    "path": "skills/studio-to-issues/SKILL.md",
+    "description": "Split requirements into independently testable issue drafts."
+  },
+  {
+    "name": "studio-triage",
+    "group": "Planning",
+    "path": "skills/studio-triage/SKILL.md",
+    "description": "Classify reported product issues and prepare reproducible handoffs."
+  },
+  {
+    "name": "studio-handoff",
+    "group": "Planning",
+    "path": "skills/studio-handoff/SKILL.md",
+    "description": "Prepare a continuation brief for a design or engineering session."
+  },
+  {
+    "name": "studio-zoom-out",
+    "group": "Planning",
+    "path": "skills/studio-zoom-out/SKILL.md",
+    "description": "Explain a project's architecture and current task in context."
+  },
+  {
+    "name": "studio-caveman",
+    "group": "Planning",
+    "path": "skills/studio-caveman/SKILL.md",
+    "description": "Compress an engineering update when terseness is requested."
+  },
+  {
+    "name": "studio-prototype",
+    "group": "Engineering",
+    "path": "skills/studio-prototype/SKILL.md",
+    "description": "Build comparable UI variations or a runnable state prototype."
+  },
+  {
+    "name": "studio-improve-architecture",
+    "group": "Engineering",
+    "path": "skills/studio-improve-architecture/SKILL.md",
+    "description": "Review module boundaries before a refactor."
+  },
+  {
+    "name": "studio-git-guardrails",
+    "group": "Engineering",
+    "path": "skills/studio-git-guardrails/SKILL.md",
+    "description": "Review a proposed Git operation and isolate scoped work."
+  },
+  {
+    "name": "studio-setup-pre-commit",
+    "group": "Engineering",
+    "path": "skills/studio-setup-pre-commit/SKILL.md",
+    "description": "Prepare project-specific local quality checks."
+  },
+  {
+    "name": "studio-migrate-to-shoehorn",
+    "group": "Engineering",
+    "path": "skills/studio-migrate-to-shoehorn/SKILL.md",
+    "description": "Plan a type-safe migration of existing test factories."
+  },
+  {
+    "name": "studio-scaffold-exercises",
+    "group": "Engineering",
+    "path": "skills/studio-scaffold-exercises/SKILL.md",
+    "description": "Design hands-on exercises for a project skill."
+  },
+  {
+    "name": "studio-write-a-skill",
+    "group": "Engineering",
+    "path": "skills/studio-write-a-skill/SKILL.md",
+    "description": "Create an additional Brand Studio module."
+  },
+  {
+    "name": "studio-skill-cleaner",
+    "group": "Engineering",
+    "path": "skills/studio-skill-cleaner/SKILL.md",
+    "description": "Check local module discovery and package consistency."
+  },
+  {
+    "name": "studio-setup-studio-skills",
+    "group": "Engineering",
+    "path": "skills/studio-setup-studio-skills/SKILL.md",
+    "description": "Set up the portable suite in a local skill directory."
+  },
+  {
+    "name": "studio-brand-intake",
+    "group": "Design",
+    "path": "skills/studio-brand-intake/SKILL.md",
+    "description": "Resolve brand.md, design.md, asset sources and theme conflicts."
+  },
+  {
+    "name": "studio-lp-design",
+    "group": "Design",
+    "path": "skills/studio-lp-design/SKILL.md",
+    "description": "Build or redesign a responsive branded landing page, home page or campaign."
+  },
+  {
+    "name": "studio-design-system",
+    "group": "Design",
+    "path": "skills/studio-design-system/SKILL.md",
+    "description": "Create or audit a design system and its reusable component contracts."
+  },
+  {
+    "name": "studio-motion",
+    "group": "Design",
+    "path": "skills/studio-motion/SKILL.md",
+    "description": "Design purposeful web animation and interactive campaign concepts."
+  },
+  {
+    "name": "studio-figma-make",
+    "group": "Design",
+    "path": "skills/studio-figma-make/SKILL.md",
+    "description": "Compose an executable Figma Make prompt for a specific artifact."
+  },
+  {
+    "name": "studio-figma-qa",
+    "group": "Design",
+    "path": "skills/studio-figma-qa/SKILL.md",
+    "description": "Compare Figma frames against a brand system and optionally a rendered page."
+  },
+  {
+    "name": "studio-webflow",
+    "group": "Design",
+    "path": "skills/studio-webflow/SKILL.md",
+    "description": "Translate a branded page into reusable Webflow components and collections."
+  },
+  {
+    "name": "studio-copywriting",
+    "group": "Campaign",
+    "path": "skills/studio-copywriting/SKILL.md",
+    "description": "Draft or edit branded landing page and campaign copy."
+  },
+  {
+    "name": "studio-cro",
+    "group": "Campaign",
+    "path": "skills/studio-cro/SKILL.md",
+    "description": "Diagnose a weak conversion journey and prioritize experiments."
+  },
+  {
+    "name": "studio-seo-audit",
+    "group": "Campaign",
+    "path": "skills/studio-seo-audit/SKILL.md",
+    "description": "Audit search eligibility, page intent and internal discovery."
+  },
+  {
+    "name": "studio-schema",
+    "group": "Campaign",
+    "path": "skills/studio-schema/SKILL.md",
+    "description": "Map visible page entities to structured data and verify parity."
+  },
+  {
+    "name": "studio-launch",
+    "group": "Campaign",
+    "path": "skills/studio-launch/SKILL.md",
+    "description": "Plan a coordinated launch across channels."
+  },
+  {
+    "name": "studio-frontend-review",
+    "group": "Engineering",
+    "path": "skills/studio-frontend-review/SKILL.md",
+    "description": "Review HTML, CSS and JavaScript for brand fidelity, reliability and maintainability."
+  },
+  {
+    "name": "studio-qa",
+    "group": "Engineering",
+    "path": "skills/studio-qa/SKILL.md",
+    "description": "Run responsive browser QA for a local or authorized page."
+  },
+  {
+    "name": "studio-webwright",
+    "group": "Engineering",
+    "path": "skills/studio-webwright/SKILL.md",
+    "description": "Design a repeatable multi-step browser test for a complex flow."
+  },
+  {
+    "name": "studio-launch-checklist",
+    "group": "Engineering",
+    "path": "skills/studio-launch-checklist/SKILL.md",
+    "description": "Run four release gates for a website and summarize readiness."
+  },
+  {
+    "name": "studio-collateral-design",
+    "group": "Collateral",
+    "path": "skills/studio-collateral-design/SKILL.md",
+    "description": "Plan and produce one or more branded collateral formats."
+  },
+  {
+    "name": "studio-deck",
+    "group": "Collateral",
+    "path": "skills/studio-deck/SKILL.md",
+    "description": "Build an editable PowerPoint presentation or a structured storyboard."
+  },
+  {
+    "name": "studio-document",
+    "group": "Collateral",
+    "path": "skills/studio-document/SKILL.md",
+    "description": "Produce branded Word documents, reports and PDF briefs."
+  },
+  {
+    "name": "studio-battlecard",
+    "group": "Collateral",
+    "path": "skills/studio-battlecard/SKILL.md",
+    "description": "Prepare internal competitive battlecards and objection handling."
+  },
+  {
+    "name": "studio-one-pager",
+    "group": "Collateral",
+    "path": "skills/studio-one-pager/SKILL.md",
+    "description": "Design a single-page buyer or partner brief."
+  },
+  {
+    "name": "studio-carousel",
+    "group": "Collateral",
+    "path": "skills/studio-carousel/SKILL.md",
+    "description": "Turn source content into an ordered social carousel."
+  },
+  {
+    "name": "studio-media-kit",
+    "group": "Collateral",
+    "path": "skills/studio-media-kit/SKILL.md",
+    "description": "Build brand asset kits, banners and social placements."
+  },
+  {
+    "name": "studio-ai-risk-management",
+    "group": "Assurance",
+    "path": "skills/studio-ai-risk-management/SKILL.md",
+    "description": "Apply the NIST AI Risk Management Framework (AI RMF 1.0) and adjacent guidance to AI / ML systems \u2014 model lifecycle governance, fairness and bias evaluation, robustness, transparency, accountability, third-party model risk, monitoring for drift, and AI incident response. Broader than prompt-injection (which is the security slice). Use when the user mentions 'AI risk,' 'AI governance,' 'NIST AI RMF,' 'AI compliance,' 'ML governance,' 'model risk management,' 'AI fairness,' 'AI bias,' 'algorithmic accountability,' 'AI Bill of Rights,' 'EU AI Act,' 'AI transparency,' 'model card,' 'AI red team,' 'AI safety,' 'responsible AI,' 'model drift,' 'concept drift,' 'AI monitoring,' 'AI incident,' or needs to assess or govern an AI / ML system."
+  },
+  {
+    "name": "studio-csf-mapping",
+    "group": "Assurance",
+    "path": "skills/studio-csf-mapping/SKILL.md",
+    "description": "Map your security posture against the NIST Cybersecurity Framework 2.0 (Govern, Identify, Protect, Detect, Respond, Recover). Produce a gap analysis, current/target tier assessment, and roadmap in the governance language that boards, auditors, and CISOs actually use. Use when the user mentions 'NIST CSF,' 'CSF 2.0,' 'cybersecurity framework,' 'security posture,' 'governance mapping,' 'CSF gap analysis,' 'CSF tiers,' 'cybersecurity maturity,' 'security roadmap,' 'CISO report,' 'board reporting,' 'security program,' or needs to translate technical findings into governance language."
+  },
+  {
+    "name": "studio-privacy-engineering",
+    "group": "Assurance",
+    "path": "skills/studio-privacy-engineering/SKILL.md",
+    "description": "Implement and audit privacy controls in product and infrastructure \u2014 GDPR, CCPA / CPRA, LGPD, PIPEDA. Covers data minimization, lawful basis, consent management, data subject access requests (DSARs \u2014 access, deletion, portability), data processing agreements, DPIA / TIA, breach notification timing, data classification, and the technical implementation of 'right to be forgotten' across backups, caches, analytics, and third parties. Use when the user mentions 'GDPR,' 'CCPA,' 'CPRA,' 'data privacy,' 'privacy engineering,' 'data subject access request,' 'DSAR,' 'right to deletion,' 'right to be forgotten,' 'data portability,' 'consent management,' 'cookie consent,' 'data minimization,' 'DPIA,' 'data protection impact assessment,' 'breach notification,' 'BAA,' 'DPA,' 'data processing agreement,' 'sub-processor,' 'cross-border data transfer,' 'SCCs,' or needs to implement or review privacy controls."
+  },
+  {
+    "name": "studio-security-comms",
+    "group": "Assurance",
+    "path": "skills/studio-security-comms/SKILL.md",
+    "description": "Translate technical security work into the language of non-security audiences \u2014 board, executives, engineering, customer success, customers, legal, procurement, sales. Covers incident communication, post-mortem narrative, audit-findings-for-stakeholders, risk justification, security spend justification, and customer-facing breach disclosure. Use when the user mentions 'security comms,' 'communicate this finding,' 'explain to my boss,' 'board update,' 'executive summary,' 'incident communication,' 'breach notification,' 'customer disclosure,' 'security memo,' 'post-mortem narrative,' 'risk justification,' 'why this matters to the business,' 'translate this finding,' 'stakeholder update,' or has technical security work that needs to land with a non-security audience."
+  },
+  {
+    "name": "studio-incident-triage",
+    "group": "Assurance",
+    "path": "skills/studio-incident-triage/SKILL.md",
+    "description": "Guide rapid triage and initial response to security incidents following NIST SP 800-61 methodology. Use when the user mentions 'incident response,' 'security incident,' 'triage,' 'we've been hacked,' 'breach,' 'compromised,' 'malware detected,' 'suspicious activity,' 'IOC,' 'indicators of compromise,' or needs help handling a security event."
+  },
+  {
+    "name": "studio-soc-operations",
+    "group": "Assurance",
+    "path": "skills/studio-soc-operations/SKILL.md",
+    "description": "Build, run, and improve a Security Operations Center \u2014 alert prioritization, runbook authoring, escalation criteria, on-call structure, alert tuning workflow, MTTD / MTTR / fidelity KPIs, analyst tiering, and shift handoffs. Use when the user mentions 'SOC,' 'security operations,' 'SOC analyst,' 'alert triage workflow,' 'runbook,' 'escalation,' 'on-call,' 'SOC tiering,' 'tier 1 / tier 2,' 'MTTD,' 'MTTR,' 'alert fatigue,' 'alert tuning,' 'shift handoff,' 'SOAR,' or wants to design or improve a security operations team."
+  },
+  {
+    "name": "studio-hipaa-audit",
+    "group": "Assurance",
+    "path": "skills/studio-hipaa-audit/SKILL.md",
+    "description": "Audit applications and infrastructure handling Protected Health Information against HIPAA \u2014 Security Rule (administrative, physical, technical safeguards), Privacy Rule, Breach Notification Rule, plus HITECH. Covers ePHI scoping, the 18 HIPAA identifiers, Business Associate Agreement (BAA) chain-of-liability, minimum-necessary standard, and breach notification timing. Use when the user mentions 'HIPAA,' 'HIPAA Security Rule,' 'HIPAA Privacy Rule,' 'PHI,' 'ePHI,' 'protected health information,' 'BAA,' 'business associate agreement,' 'covered entity,' 'business associate,' 'minimum necessary,' 'HIPAA breach,' 'HITECH,' 'healthcare compliance,' 'medical data,' 'patient data,' or audits any system that creates, receives, maintains, or transmits PHI."
+  },
+  {
+    "name": "studio-pci-audit",
+    "group": "Assurance",
+    "path": "skills/studio-pci-audit/SKILL.md",
+    "description": "Audit applications and infrastructure handling payment card data against PCI DSS v4.0. Heavy emphasis on scope determination (the single most-leveraged variable) plus the engineering-relevant requirements \u2014 Req 3 (storage of CHD), Req 4 (transmission), Req 6 (secure SDLC), Req 7-8 (access), Req 10 (logging), Req 11 (testing), Req 12 (program). Use when the user mentions 'PCI,' 'PCI DSS,' 'PCI DSS 4.0,' 'payment card,' 'cardholder data,' 'CHD,' 'PAN,' 'PCI scope,' 'PCI compliance,' 'SAQ,' 'AoC,' 'attestation of compliance,' 'tokenization,' 'P2PE,' 'network segmentation for PCI,' or audits any system that stores, processes, or transmits payment card data."
+  },
+  {
+    "name": "studio-api-audit",
+    "group": "Assurance",
+    "path": "skills/studio-api-audit/SKILL.md",
+    "description": "Review API integration boundaries for an authorized defensive review."
+  },
+  {
+    "name": "studio-breach-patterns",
+    "group": "Assurance",
+    "path": "skills/studio-breach-patterns/SKILL.md",
+    "description": "Translate past incidents into prevention work for an authorized defensive review."
+  },
+  {
+    "name": "studio-cloud-audit",
+    "group": "Assurance",
+    "path": "skills/studio-cloud-audit/SKILL.md",
+    "description": "Review supplied hosting configuration for an authorized defensive review."
+  },
+  {
+    "name": "studio-container-audit",
+    "group": "Assurance",
+    "path": "skills/studio-container-audit/SKILL.md",
+    "description": "Review container build hygiene for an authorized defensive review."
+  },
+  {
+    "name": "studio-crypto-implementation",
+    "group": "Assurance",
+    "path": "skills/studio-crypto-implementation/SKILL.md",
+    "description": "Check use of established cryptography libraries for an authorized defensive review."
+  },
+  {
+    "name": "studio-dependency-audit",
+    "group": "Assurance",
+    "path": "skills/studio-dependency-audit/SKILL.md",
+    "description": "Review dependency maintenance and release risk for an authorized defensive review."
+  },
+  {
+    "name": "studio-disk-forensics",
+    "group": "Assurance",
+    "path": "skills/studio-disk-forensics/SKILL.md",
+    "description": "Organize supplied evidence records for an authorized defensive review."
+  },
+  {
+    "name": "studio-finding-triage",
+    "group": "Assurance",
+    "path": "skills/studio-finding-triage/SKILL.md",
+    "description": "Prioritize reported issues for an authorized defensive review."
+  },
+  {
+    "name": "studio-iam-audit",
+    "group": "Assurance",
+    "path": "skills/studio-iam-audit/SKILL.md",
+    "description": "Review documented access roles for an authorized defensive review."
+  },
+  {
+    "name": "studio-mobile-audit",
+    "group": "Assurance",
+    "path": "skills/studio-mobile-audit/SKILL.md",
+    "description": "Check privacy and mobile release settings for an authorized defensive review."
+  },
+  {
+    "name": "studio-owasp-audit",
+    "group": "Assurance",
+    "path": "skills/studio-owasp-audit/SKILL.md",
+    "description": "Review application safety controls for an authorized defensive review."
+  },
+  {
+    "name": "studio-prompt-injection",
+    "group": "Assurance",
+    "path": "skills/studio-prompt-injection/SKILL.md",
+    "description": "Design boundaries for AI features for an authorized defensive review."
+  },
+  {
+    "name": "studio-secrets-audit",
+    "group": "Assurance",
+    "path": "skills/studio-secrets-audit/SKILL.md",
+    "description": "Prevent publishing private configuration for an authorized defensive review."
+  },
+  {
+    "name": "studio-siem-detection",
+    "group": "Assurance",
+    "path": "skills/studio-siem-detection/SKILL.md",
+    "description": "Check operational monitoring coverage for an authorized defensive review."
+  },
+  {
+    "name": "studio-threat-hunting",
+    "group": "Assurance",
+    "path": "skills/studio-threat-hunting/SKILL.md",
+    "description": "Review defensive telemetry coverage for an authorized defensive review."
+  },
+  {
+    "name": "studio-threat-modeling",
+    "group": "Assurance",
+    "path": "skills/studio-threat-modeling/SKILL.md",
+    "description": "Model trust boundaries before building for an authorized defensive review."
+  },
+  {
+    "name": "studio-public-footprint",
+    "group": "Assurance",
+    "path": "skills/studio-public-footprint/SKILL.md",
+    "description": "Review a supplied public asset inventory for an authorized defensive review."
+  },
+  {
+    "name": "studio-asset-register",
+    "group": "Assurance",
+    "path": "skills/studio-asset-register/SKILL.md",
+    "description": "Prepare a release asset register for an authorized defensive review."
+  },
+  {
+    "name": "studio-assessment-scope",
+    "group": "Assurance",
+    "path": "skills/studio-assessment-scope/SKILL.md",
+    "description": "Draft a defensive review charter for an authorized defensive review."
+  },
+  {
+    "name": "studio-remediation-review",
+    "group": "Assurance",
+    "path": "skills/studio-remediation-review/SKILL.md",
+    "description": "Evaluate proposed fixes from existing reports for an authorized defensive review."
+  },
+  {
+    "name": "studio-release-safety",
+    "group": "Assurance",
+    "path": "skills/studio-release-safety/SKILL.md",
+    "description": "Review deployment safeguards for an authorized defensive review."
+  }
+]

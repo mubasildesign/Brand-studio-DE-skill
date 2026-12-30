@@ -1,0 +1,17 @@
+/* Bind these custom properties to the project's existing semantic tokens. */
+.studio-shell {
+  inline-size: min(var(--content-max), calc(100% - 2 * var(--gutter)));
+  margin-inline: auto;
+}
+.studio-grid {
+  display: grid;
+  gap: var(--column-gap);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--item-min)), 1fr));
+}
+.studio-grid > * { min-inline-size: 0; overflow-wrap: anywhere; }
+.studio-grid :is(img, video) { max-inline-size: 100%; block-size: auto; }
+.studio-table { overflow-x: auto; }
+.studio-shell :focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) {
+  .studio-shell [data-reveal] { opacity: 1; transform: none; transition: none; animation: none; }
+}

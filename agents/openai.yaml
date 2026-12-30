@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Studio"
+  short_description: "Design engineering, campaigns and collateral"
+  default_prompt: "Use $brand-studio with my project guide to design, build and test this deliverable."
